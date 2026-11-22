@@ -1,0 +1,215 @@
+2026-11-22T15:41:11.888+05:30  INFO 13688 --- [60-Server-App] [restartedMain] com.tca.Application                      : Starting Application using Java 25.0.3 with PID 13688 (D:\JAVA\Spring-Boot-2026\SB-Workspaces\06-spring-REST\62-Logging-App-Rest-API\target\classes started by G P LOHARKHEDE in D:\JAVA\Spring-Boot-2026\SB-Workspaces\06-spring-REST\62-Logging-App-Rest-API)
+2026-11-22T15:41:11.894+05:30 DEBUG 13688 --- [60-Server-App] [restartedMain] com.tca.Application                      : Running with Spring Boot v4.1.1, Spring v7.0.9
+2026-11-22T15:41:11.901+05:30  INFO 13688 --- [60-Server-App] [restartedMain] com.tca.Application                      : No active profile set, falling back to 1 default profile: "default"
+2026-11-22T15:41:12.084+05:30  INFO 13688 --- [60-Server-App] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2026-11-22T15:41:12.084+05:30  INFO 13688 --- [60-Server-App] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2026-11-22T15:41:14.169+05:30  INFO 13688 --- [60-Server-App] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-11-22T15:41:14.337+05:30  INFO 13688 --- [60-Server-App] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 136 ms. Found 1 JPA repository interface.
+2026-11-22T15:41:16.494+05:30  INFO 13688 --- [60-Server-App] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8080 (http)
+2026-11-22T15:41:16.550+05:30  INFO 13688 --- [60-Server-App] [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-11-22T15:41:16.551+05:30  INFO 13688 --- [60-Server-App] [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.24]
+2026-11-22T15:41:16.671+05:30  INFO 13688 --- [60-Server-App] [restartedMain] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 4569 ms
+2026-11-22T15:41:17.097+05:30  INFO 13688 --- [60-Server-App] [restartedMain] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-11-22T15:41:17.228+05:30  INFO 13688 --- [60-Server-App] [restartedMain] org.hibernate.orm.core                   : HHH000001: Hibernate ORM core version 7.4.5.Final
+2026-11-22T15:41:18.629+05:30  INFO 13688 --- [60-Server-App] [restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-11-22T15:41:18.814+05:30  INFO 13688 --- [60-Server-App] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-11-22T15:41:20.240+05:30  INFO 13688 --- [60-Server-App] [restartedMain] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@462ee2f
+2026-11-22T15:41:20.245+05:30  INFO 13688 --- [60-Server-App] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-11-22T15:41:20.447+05:30  WARN 13688 --- [60-Server-App] [restartedMain] org.hibernate.orm.deprecation            : HHH90000025: MySQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-11-22T15:41:20.822+05:30  INFO 13688 --- [60-Server-App] [restartedMain] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [jdbc:mysql://localhost:3306/sb01db]
+	Database driver: MySQL Connector/J
+	Database dialect: MySQLDialect
+	Database version: 8.0.36
+	Default catalog/schema: sb01db/undefined
+	Autocommit mode: undefined/unknown
+	Isolation level: REPEATABLE_READ [default REPEATABLE_READ]
+	JDBC fetch size: none
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-11-22T15:41:24.925+05:30  INFO 13688 --- [60-Server-App] [restartedMain] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-11-22T15:41:25.429+05:30  INFO 13688 --- [60-Server-App] [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-11-22T15:41:25.825+05:30  INFO 13688 --- [60-Server-App] [restartedMain] o.s.d.j.r.query.QueryEnhancerFactories   : Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-11-22T15:41:26.617+05:30  WARN 13688 --- [60-Server-App] [restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-11-22T15:41:27.815+05:30  INFO 13688 --- [60-Server-App] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8080 (http) with context path '/'
+2026-11-22T15:41:27.858+05:30  INFO 13688 --- [60-Server-App] [restartedMain] com.tca.Application                      : Started Application in 17.205 seconds (process running for 20.831)
+2026-11-22T15:42:30.513+05:30  INFO 13688 --- [60-Server-App] [http-nio-8080-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-11-22T15:42:30.514+05:30  INFO 13688 --- [60-Server-App] [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-11-22T15:42:30.518+05:30  INFO 13688 --- [60-Server-App] [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 3 ms
+2026-11-22T15:42:30.620+05:30  INFO 13688 --- [60-Server-App] [http-nio-8080-exec-1] com.tca.api.EmployeeRestController       : GET /employee/2 - Request Received
+2026-11-22T15:42:30.856+05:30  INFO 13688 --- [60-Server-App] [http-nio-8080-exec-1] com.tca.api.EmployeeRestController       : GET /employee/2 - Employee Found: Rahul Sharma
+2026-11-22T15:45:37.787+05:30  INFO 13688 --- [60-Server-App] [http-nio-8080-exec-5] com.tca.api.EmployeeRestController       : GET /employee/100 - Request Received
+2026-11-22T15:45:37.798+05:30  WARN 13688 --- [60-Server-App] [http-nio-8080-exec-5] com.tca.api.EmployeeRestController       : GET /employee/100 - Employee Not Found
+2026-11-22T15:45:37.816+05:30  WARN 13688 --- [60-Server-App] [http-nio-8080-exec-5] .m.m.a.ExceptionHandlerExceptionResolver : Resolved [com.tca.exception.EmployeeNotFoundException: Employee with empno:100 does not Exist !]
+2026-11-22T15:50:27.515+05:30  INFO 13688 --- [60-Server-App] [File Watcher] rtingClassPathChangeChangedEventListener : Restarting due to 1 class path change (0 additions, 0 deletions, 1 modification)
+2026-11-22T15:50:27.523+05:30  INFO 13688 --- [60-Server-App] [Thread-1] o.s.boot.tomcat.GracefulShutdown         : Commencing graceful shutdown. Waiting for active requests to complete
+2026-11-22T15:50:27.530+05:30  INFO 13688 --- [60-Server-App] [tomcat-shutdown] o.s.boot.tomcat.GracefulShutdown         : Graceful shutdown complete
+2026-11-22T15:50:27.539+05:30  INFO 13688 --- [60-Server-App] [Thread-1] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-11-22T15:50:27.544+05:30  INFO 13688 --- [60-Server-App] [Thread-1] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2026-11-22T15:50:27.572+05:30  INFO 13688 --- [60-Server-App] [Thread-1] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+2026-11-22T15:50:27.790+05:30  INFO 13688 --- [60-Server-App] [restartedMain] com.tca.Application                      : Starting Application using Java 25.0.3 with PID 13688 (D:\JAVA\Spring-Boot-2026\SB-Workspaces\06-spring-REST\62-Logging-App-Rest-API\target\classes started by G P LOHARKHEDE in D:\JAVA\Spring-Boot-2026\SB-Workspaces\06-spring-REST\62-Logging-App-Rest-API)
+2026-11-22T15:50:27.791+05:30 DEBUG 13688 --- [60-Server-App] [restartedMain] com.tca.Application                      : Running with Spring Boot v4.1.1, Spring v7.0.9
+2026-11-22T15:50:27.792+05:30  INFO 13688 --- [60-Server-App] [restartedMain] com.tca.Application                      : No active profile set, falling back to 1 default profile: "default"
+2026-11-22T15:50:28.178+05:30  INFO 13688 --- [60-Server-App] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-11-22T15:50:28.201+05:30  INFO 13688 --- [60-Server-App] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 19 ms. Found 1 JPA repository interface.
+2026-11-22T15:50:28.416+05:30  INFO 13688 --- [60-Server-App] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8080 (http)
+2026-11-22T15:50:28.419+05:30  INFO 13688 --- [60-Server-App] [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-11-22T15:50:28.420+05:30  INFO 13688 --- [60-Server-App] [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.24]
+2026-11-22T15:50:28.516+05:30  INFO 13688 --- [60-Server-App] [restartedMain] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 717 ms
+2026-11-22T15:50:28.681+05:30  INFO 13688 --- [60-Server-App] [restartedMain] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-11-22T15:50:28.790+05:30  INFO 13688 --- [60-Server-App] [restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-11-22T15:50:28.794+05:30  INFO 13688 --- [60-Server-App] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-2 - Starting...
+2026-11-22T15:50:28.844+05:30  INFO 13688 --- [60-Server-App] [restartedMain] com.zaxxer.hikari.pool.HikariPool        : HikariPool-2 - Added connection com.mysql.cj.jdbc.ConnectionImpl@6a200958
+2026-11-22T15:50:28.844+05:30  INFO 13688 --- [60-Server-App] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-2 - Start completed.
+2026-11-22T15:50:28.847+05:30  WARN 13688 --- [60-Server-App] [restartedMain] org.hibernate.orm.deprecation            : HHH90000025: MySQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-11-22T15:50:28.849+05:30  INFO 13688 --- [60-Server-App] [restartedMain] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [jdbc:mysql://localhost:3306/sb01db]
+	Database driver: MySQL Connector/J
+	Database dialect: MySQLDialect
+	Database version: 8.0.36
+	Default catalog/schema: sb01db/undefined
+	Autocommit mode: undefined/unknown
+	Isolation level: REPEATABLE_READ [default REPEATABLE_READ]
+	JDBC fetch size: none
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-11-22T15:50:28.990+05:30  INFO 13688 --- [60-Server-App] [restartedMain] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-11-22T15:50:29.129+05:30  INFO 13688 --- [60-Server-App] [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-11-22T15:50:29.340+05:30  WARN 13688 --- [60-Server-App] [restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-11-22T15:50:29.612+05:30  INFO 13688 --- [60-Server-App] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8080 (http) with context path '/'
+2026-11-22T15:50:29.639+05:30  INFO 13688 --- [60-Server-App] [restartedMain] com.tca.Application                      : Started Application in 1.912 seconds (process running for 562.612)
+2026-11-22T15:50:29.644+05:30  INFO 13688 --- [60-Server-App] [restartedMain] .ConditionEvaluationDeltaLoggingListener : Condition evaluation unchanged
+2026-11-22T15:50:39.575+05:30  INFO 13688 --- [60-Server-App] [http-nio-8080-exec-2] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-11-22T15:50:39.576+05:30  INFO 13688 --- [60-Server-App] [http-nio-8080-exec-2] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-11-22T15:50:39.578+05:30  INFO 13688 --- [60-Server-App] [http-nio-8080-exec-2] o.s.web.servlet.DispatcherServlet        : Completed initialization in 2 ms
+2026-11-22T15:50:39.582+05:30  INFO 13688 --- [60-Server-App] [http-nio-8080-exec-2] com.tca.api.EmployeeRestController       : GET /employees Fetching all Employees
+2026-11-22T15:50:39.937+05:30  INFO 13688 --- [60-Server-App] [http-nio-8080-exec-2] com.tca.api.EmployeeRestController       : GET /employees Total Employees Fetched
+2026-11-22T15:50:39.937+05:30 DEBUG 13688 --- [60-Server-App] [http-nio-8080-exec-2] com.tca.api.EmployeeRestController       : GET /employees Employee List: [Employee(id=1, name=Akshay, email=akki@example.com, department=IT, salary=40000.0), Employee(id=2, name=Rahul Sharma, email=rahul@example.com, department=HR, salary=30000.0), Employee(id=3, name=Priya Deshmukh, email=priya@example.com, department=Finance, salary=40000.0), Employee(id=4, name=Amit Kulkarni, email=amit@example.com, department=IT, salary=45000.0), Employee(id=5, name=Sneha Joshi, email=sneha@example.com, department=Marketing, salary=32000.0), Employee(id=6, name=Rohan Patil, email=rohan@example.com, department=IT, salary=38000.0), Employee(id=7, name=Neha Sharma, email=neha@example.com, department=HR, salary=32000.0), Employee(id=8, name=Pooja More, email=pooja@example.com, department=Finance, salary=42000.0), Employee(id=9, name=Sagar Jadhav, email=sagar@example.com, department=IT, salary=50000.0), Employee(id=10, name=Kiran Pawar, email=kiran@example.com, department=Marketing, salary=34000.0), Employee(id=11, name=Snehal Shinde, email=snehal@example.com, department=HR, salary=36000.0), Employee(id=12, name=Vikas Desai, email=vikas@example.com, department=Finance, salary=46000.0), Employee(id=13, name=Manoj Patil, email=manoj@example.com, department=IT, salary=55000.0), Employee(id=14, name=Priyanka Kale, email=priyanka@example.com, department=Marketing, salary=39000.0), Employee(id=15, name=Nikhil Joshi, email=nikhil@example.com, department=IT, salary=41000.0), Employee(id=16, name=Aarti Pawar, email=aarti@example.com, department=Finance, salary=37000.0), Employee(id=17, name=Nikhil Joshi, email=nikks@example.com, department=IT, salary=41000.0), Employee(id=18, name=suyog Patil, email=suyog@gmail.com, department=IT, salary=55000.0)]
+2026-11-22T15:52:55.563+05:30  INFO 13688 --- [60-Server-App] [File Watcher] rtingClassPathChangeChangedEventListener : Restarting due to 1 class path change (0 additions, 0 deletions, 1 modification)
+2026-11-22T15:52:55.567+05:30  INFO 13688 --- [60-Server-App] [Thread-5] o.s.boot.tomcat.GracefulShutdown         : Commencing graceful shutdown. Waiting for active requests to complete
+2026-11-22T15:52:55.574+05:30  INFO 13688 --- [60-Server-App] [tomcat-shutdown] o.s.boot.tomcat.GracefulShutdown         : Graceful shutdown complete
+2026-11-22T15:52:55.581+05:30  INFO 13688 --- [60-Server-App] [Thread-5] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-11-22T15:52:55.583+05:30  INFO 13688 --- [60-Server-App] [Thread-5] com.zaxxer.hikari.HikariDataSource       : HikariPool-2 - Shutdown initiated...
+2026-11-22T15:52:55.595+05:30  INFO 13688 --- [60-Server-App] [Thread-5] com.zaxxer.hikari.HikariDataSource       : HikariPool-2 - Shutdown completed.
+2026-11-22T15:52:55.769+05:30  INFO 13688 --- [60-Server-App] [restartedMain] com.tca.Application                      : Starting Application using Java 25.0.3 with PID 13688 (D:\JAVA\Spring-Boot-2026\SB-Workspaces\06-spring-REST\62-Logging-App-Rest-API\target\classes started by G P LOHARKHEDE in D:\JAVA\Spring-Boot-2026\SB-Workspaces\06-spring-REST\62-Logging-App-Rest-API)
+2026-11-22T15:52:55.770+05:30 DEBUG 13688 --- [60-Server-App] [restartedMain] com.tca.Application                      : Running with Spring Boot v4.1.1, Spring v7.0.9
+2026-11-22T15:52:55.770+05:30  INFO 13688 --- [60-Server-App] [restartedMain] com.tca.Application                      : No active profile set, falling back to 1 default profile: "default"
+2026-11-22T15:52:56.180+05:30  INFO 13688 --- [60-Server-App] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-11-22T15:52:56.202+05:30  INFO 13688 --- [60-Server-App] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 19 ms. Found 1 JPA repository interface.
+2026-11-22T15:52:56.428+05:30  INFO 13688 --- [60-Server-App] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8080 (http)
+2026-11-22T15:52:56.430+05:30  INFO 13688 --- [60-Server-App] [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-11-22T15:52:56.431+05:30  INFO 13688 --- [60-Server-App] [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.24]
+2026-11-22T15:52:56.486+05:30  INFO 13688 --- [60-Server-App] [restartedMain] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 711 ms
+2026-11-22T15:52:56.566+05:30  INFO 13688 --- [60-Server-App] [restartedMain] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-11-22T15:52:56.638+05:30  INFO 13688 --- [60-Server-App] [restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-11-22T15:52:56.640+05:30  INFO 13688 --- [60-Server-App] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-3 - Starting...
+2026-11-22T15:52:56.665+05:30  INFO 13688 --- [60-Server-App] [restartedMain] com.zaxxer.hikari.pool.HikariPool        : HikariPool-3 - Added connection com.mysql.cj.jdbc.ConnectionImpl@27edf739
+2026-11-22T15:52:56.666+05:30  INFO 13688 --- [60-Server-App] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-3 - Start completed.
+2026-11-22T15:52:56.668+05:30  WARN 13688 --- [60-Server-App] [restartedMain] org.hibernate.orm.deprecation            : HHH90000025: MySQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-11-22T15:52:56.670+05:30  INFO 13688 --- [60-Server-App] [restartedMain] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [jdbc:mysql://localhost:3306/sb01db]
+	Database driver: MySQL Connector/J
+	Database dialect: MySQLDialect
+	Database version: 8.0.36
+	Default catalog/schema: sb01db/undefined
+	Autocommit mode: undefined/unknown
+	Isolation level: REPEATABLE_READ [default REPEATABLE_READ]
+	JDBC fetch size: none
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-11-22T15:52:56.781+05:30  INFO 13688 --- [60-Server-App] [restartedMain] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-11-22T15:52:56.931+05:30  INFO 13688 --- [60-Server-App] [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-11-22T15:52:57.083+05:30  WARN 13688 --- [60-Server-App] [restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-11-22T15:52:57.292+05:30  INFO 13688 --- [60-Server-App] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8080 (http) with context path '/'
+2026-11-22T15:52:57.303+05:30  INFO 13688 --- [60-Server-App] [restartedMain] com.tca.Application                      : Started Application in 1.591 seconds (process running for 710.276)
+2026-11-22T15:52:57.306+05:30  INFO 13688 --- [60-Server-App] [restartedMain] .ConditionEvaluationDeltaLoggingListener : Condition evaluation unchanged
+2026-11-22T15:53:59.373+05:30  INFO 13688 --- [60-Server-App] [File Watcher] rtingClassPathChangeChangedEventListener : Restarting due to 1 class path change (0 additions, 0 deletions, 1 modification)
+2026-11-22T15:53:59.378+05:30  INFO 13688 --- [60-Server-App] [Thread-9] o.s.boot.tomcat.GracefulShutdown         : Commencing graceful shutdown. Waiting for active requests to complete
+2026-11-22T15:53:59.387+05:30  INFO 13688 --- [60-Server-App] [tomcat-shutdown] o.s.boot.tomcat.GracefulShutdown         : Graceful shutdown complete
+2026-11-22T15:53:59.399+05:30  INFO 13688 --- [60-Server-App] [Thread-9] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-11-22T15:53:59.401+05:30  INFO 13688 --- [60-Server-App] [Thread-9] com.zaxxer.hikari.HikariDataSource       : HikariPool-3 - Shutdown initiated...
+2026-11-22T15:53:59.422+05:30  INFO 13688 --- [60-Server-App] [Thread-9] com.zaxxer.hikari.HikariDataSource       : HikariPool-3 - Shutdown completed.
+2026-11-22T15:53:59.594+05:30  INFO 13688 --- [60-Server-App] [restartedMain] com.tca.Application                      : Starting Application using Java 25.0.3 with PID 13688 (D:\JAVA\Spring-Boot-2026\SB-Workspaces\06-spring-REST\62-Logging-App-Rest-API\target\classes started by G P LOHARKHEDE in D:\JAVA\Spring-Boot-2026\SB-Workspaces\06-spring-REST\62-Logging-App-Rest-API)
+2026-11-22T15:53:59.595+05:30  INFO 13688 --- [60-Server-App] [restartedMain] com.tca.Application                      : No active profile set, falling back to 1 default profile: "default"
+2026-11-22T15:53:59.967+05:30  INFO 13688 --- [60-Server-App] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-11-22T15:53:59.984+05:30  INFO 13688 --- [60-Server-App] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 13 ms. Found 1 JPA repository interface.
+2026-11-22T15:54:00.117+05:30  INFO 13688 --- [60-Server-App] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8080 (http)
+2026-11-22T15:54:00.118+05:30  INFO 13688 --- [60-Server-App] [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-11-22T15:54:00.119+05:30  INFO 13688 --- [60-Server-App] [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.24]
+2026-11-22T15:54:00.161+05:30  INFO 13688 --- [60-Server-App] [restartedMain] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 560 ms
+2026-11-22T15:54:00.222+05:30  INFO 13688 --- [60-Server-App] [restartedMain] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-11-22T15:54:00.284+05:30  INFO 13688 --- [60-Server-App] [restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-11-22T15:54:00.286+05:30  INFO 13688 --- [60-Server-App] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-4 - Starting...
+2026-11-22T15:54:00.348+05:30  INFO 13688 --- [60-Server-App] [restartedMain] com.zaxxer.hikari.pool.HikariPool        : HikariPool-4 - Added connection com.mysql.cj.jdbc.ConnectionImpl@2959c70b
+2026-11-22T15:54:00.350+05:30  INFO 13688 --- [60-Server-App] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-4 - Start completed.
+2026-11-22T15:54:00.355+05:30  WARN 13688 --- [60-Server-App] [restartedMain] org.hibernate.orm.deprecation            : HHH90000025: MySQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-11-22T15:54:00.357+05:30  INFO 13688 --- [60-Server-App] [restartedMain] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [jdbc:mysql://localhost:3306/sb01db]
+	Database driver: MySQL Connector/J
+	Database dialect: MySQLDialect
+	Database version: 8.0.36
+	Default catalog/schema: sb01db/undefined
+	Autocommit mode: undefined/unknown
+	Isolation level: REPEATABLE_READ [default REPEATABLE_READ]
+	JDBC fetch size: none
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-11-22T15:54:00.474+05:30  INFO 13688 --- [60-Server-App] [restartedMain] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-11-22T15:54:00.538+05:30  INFO 13688 --- [60-Server-App] [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-11-22T15:54:01.009+05:30  WARN 13688 --- [60-Server-App] [restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-11-22T15:54:01.373+05:30  INFO 13688 --- [60-Server-App] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8080 (http) with context path '/'
+2026-11-22T15:54:01.404+05:30  INFO 13688 --- [60-Server-App] [restartedMain] com.tca.Application                      : Started Application in 1.893 seconds (process running for 774.377)
+2026-11-22T15:54:01.410+05:30  INFO 13688 --- [60-Server-App] [restartedMain] .ConditionEvaluationDeltaLoggingListener : Condition evaluation unchanged
+2026-11-22T15:54:04.933+05:30  INFO 13688 --- [60-Server-App] [http-nio-8080-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-11-22T15:54:04.934+05:30  INFO 13688 --- [60-Server-App] [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-11-22T15:54:04.936+05:30  INFO 13688 --- [60-Server-App] [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 2 ms
+2026-11-22T15:54:04.939+05:30  INFO 13688 --- [60-Server-App] [http-nio-8080-exec-1] com.tca.api.EmployeeRestController       : GET /employees Fetching all Employees
+2026-11-22T15:54:04.956+05:30  INFO 13688 --- [60-Server-App] [http-nio-8080-exec-1] com.tca.api.EmployeeRestController       : GET /employees Total Employees Fetched
+2026-11-22T15:56:28.406+05:30  INFO 13688 --- [60-Server-App] [File Watcher] rtingClassPathChangeChangedEventListener : Restarting due to 1 class path change (0 additions, 0 deletions, 1 modification)
+2026-11-22T15:56:28.410+05:30  INFO 13688 --- [60-Server-App] [Thread-13] o.s.boot.tomcat.GracefulShutdown         : Commencing graceful shutdown. Waiting for active requests to complete
+2026-11-22T15:56:28.418+05:30  INFO 13688 --- [60-Server-App] [tomcat-shutdown] o.s.boot.tomcat.GracefulShutdown         : Graceful shutdown complete
+2026-11-22T15:56:28.425+05:30  INFO 13688 --- [60-Server-App] [Thread-13] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-11-22T15:56:28.426+05:30  INFO 13688 --- [60-Server-App] [Thread-13] com.zaxxer.hikari.HikariDataSource       : HikariPool-4 - Shutdown initiated...
+2026-11-22T15:56:28.437+05:30  INFO 13688 --- [60-Server-App] [Thread-13] com.zaxxer.hikari.HikariDataSource       : HikariPool-4 - Shutdown completed.
+2026-11-22T15:56:28.641+05:30  INFO 13688 --- [60-Server-App] [restartedMain] com.tca.Application                      : Starting Application using Java 25.0.3 with PID 13688 (D:\JAVA\Spring-Boot-2026\SB-Workspaces\06-spring-REST\62-Logging-App-Rest-API\target\classes started by G P LOHARKHEDE in D:\JAVA\Spring-Boot-2026\SB-Workspaces\06-spring-REST\62-Logging-App-Rest-API)
+2026-11-22T15:56:28.642+05:30  INFO 13688 --- [60-Server-App] [restartedMain] com.tca.Application                      : No active profile set, falling back to 1 default profile: "default"
+2026-11-22T15:56:29.126+05:30  INFO 13688 --- [60-Server-App] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-11-22T15:56:29.150+05:30  INFO 13688 --- [60-Server-App] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 22 ms. Found 1 JPA repository interface.
+2026-11-22T15:56:29.412+05:30  INFO 13688 --- [60-Server-App] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8080 (http)
+2026-11-22T15:56:29.415+05:30  INFO 13688 --- [60-Server-App] [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-11-22T15:56:29.416+05:30  INFO 13688 --- [60-Server-App] [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.24]
+2026-11-22T15:56:29.471+05:30  INFO 13688 --- [60-Server-App] [restartedMain] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 824 ms
+2026-11-22T15:56:29.546+05:30  INFO 13688 --- [60-Server-App] [restartedMain] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-11-22T15:56:29.646+05:30  INFO 13688 --- [60-Server-App] [restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-11-22T15:56:29.648+05:30  INFO 13688 --- [60-Server-App] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-5 - Starting...
+2026-11-22T15:56:29.715+05:30  INFO 13688 --- [60-Server-App] [restartedMain] com.zaxxer.hikari.pool.HikariPool        : HikariPool-5 - Added connection com.mysql.cj.jdbc.ConnectionImpl@89e13f8
+2026-11-22T15:56:29.716+05:30  INFO 13688 --- [60-Server-App] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-5 - Start completed.
+2026-11-22T15:56:29.718+05:30  WARN 13688 --- [60-Server-App] [restartedMain] org.hibernate.orm.deprecation            : HHH90000025: MySQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-11-22T15:56:29.719+05:30  INFO 13688 --- [60-Server-App] [restartedMain] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [jdbc:mysql://localhost:3306/sb01db]
+	Database driver: MySQL Connector/J
+	Database dialect: MySQLDialect
+	Database version: 8.0.36
+	Default catalog/schema: sb01db/undefined
+	Autocommit mode: undefined/unknown
+	Isolation level: REPEATABLE_READ [default REPEATABLE_READ]
+	JDBC fetch size: none
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-11-22T15:56:29.922+05:30  INFO 13688 --- [60-Server-App] [restartedMain] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-11-22T15:56:29.986+05:30  INFO 13688 --- [60-Server-App] [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-11-22T15:56:30.356+05:30  WARN 13688 --- [60-Server-App] [restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-11-22T15:56:30.550+05:30  INFO 13688 --- [60-Server-App] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8080 (http) with context path '/'
+2026-11-22T15:56:30.557+05:30  INFO 13688 --- [60-Server-App] [restartedMain] com.tca.Application                      : Started Application in 2.003 seconds (process running for 923.53)
+2026-11-22T15:56:30.560+05:30  INFO 13688 --- [60-Server-App] [restartedMain] .ConditionEvaluationDeltaLoggingListener : Condition evaluation unchanged
+2026-11-22T15:56:33.647+05:30  INFO 13688 --- [60-Server-App] [http-nio-8080-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-11-22T15:56:33.647+05:30  INFO 13688 --- [60-Server-App] [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-11-22T15:56:33.649+05:30  INFO 13688 --- [60-Server-App] [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 2 ms
+2026-11-22T15:56:33.652+05:30  INFO 13688 --- [60-Server-App] [http-nio-8080-exec-1] com.tca.api.EmployeeRestController       : GET /employees Fetching all Employees
+2026-11-22T15:56:33.667+05:30  INFO 13688 --- [60-Server-App] [http-nio-8080-exec-1] com.tca.api.EmployeeRestController       : GET /employees Total Employees Fetched
+2026-11-22T18:00:16.836+05:30  WARN 13688 --- [60-Server-App] [HikariPool-5:housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-5 - Thread starvation or clock leap detected (housekeeper delta=1h59m47s523µs500ns).
