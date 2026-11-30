@@ -1,16 +1,47 @@
-2026-11-23T17:05:05.483+05:30  INFO 12996 --- [60-Server-App] [http-nio-8080-exec-3] com.tca.api.EmployeeRestController       : GET /employee/2 - Request Received
-2026-11-23T17:05:05.485+05:30 ERROR 12996 --- [60-Server-App] [http-nio-8080-exec-3] com.tca.advice.GlobalExceptionHandler    : Unexpected exception occurred: 
+2026-11-29T18:39:23.659+05:30  INFO 20772 --- [60-Server-App] [restartedMain] com.tca.Application                      : Starting Application using Java 25.0.3 with PID 20772 (D:\JAVA\Spring-Boot-2026\SB-Workspaces\06-spring-REST\62-Logging-App-Rest-API\target\classes started by G P LOHARKHEDE in D:\JAVA\Spring-Boot-2026\SB-Workspaces\06-spring-REST\62-Logging-App-Rest-API)
+2026-11-29T18:39:23.672+05:30  INFO 20772 --- [60-Server-App] [restartedMain] com.tca.Application                      : No active profile set, falling back to 1 default profile: "default"
+2026-11-29T18:39:23.873+05:30  INFO 20772 --- [60-Server-App] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2026-11-29T18:39:23.875+05:30  INFO 20772 --- [60-Server-App] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2026-11-29T18:39:26.367+05:30  INFO 20772 --- [60-Server-App] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-11-29T18:39:26.501+05:30  INFO 20772 --- [60-Server-App] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 108 ms. Found 1 JPA repository interface.
+2026-11-29T18:39:27.666+05:30  INFO 20772 --- [60-Server-App] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8080 (http)
+2026-11-29T18:39:27.699+05:30  INFO 20772 --- [60-Server-App] [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-11-29T18:39:27.700+05:30  INFO 20772 --- [60-Server-App] [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.24]
+2026-11-29T18:39:27.831+05:30  INFO 20772 --- [60-Server-App] [restartedMain] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 3955 ms
+2026-11-29T18:39:28.221+05:30  INFO 20772 --- [60-Server-App] [restartedMain] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-11-29T18:39:28.344+05:30  INFO 20772 --- [60-Server-App] [restartedMain] org.hibernate.orm.core                   : HHH000001: Hibernate ORM core version 7.4.5.Final
+2026-11-29T18:39:29.119+05:30  INFO 20772 --- [60-Server-App] [restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-11-29T18:39:29.209+05:30  INFO 20772 --- [60-Server-App] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-11-29T18:39:30.550+05:30  INFO 20772 --- [60-Server-App] [restartedMain] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@3cd562ac
+2026-11-29T18:39:30.553+05:30  INFO 20772 --- [60-Server-App] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-11-29T18:39:30.701+05:30  WARN 20772 --- [60-Server-App] [restartedMain] org.hibernate.orm.deprecation            : HHH90000025: MySQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-11-29T18:39:30.739+05:30  INFO 20772 --- [60-Server-App] [restartedMain] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [jdbc:mysql://localhost:3306/sb01db]
+	Database driver: MySQL Connector/J
+	Database dialect: MySQLDialect
+	Database version: 8.0.36
+	Default catalog/schema: sb01db/undefined
+	Autocommit mode: undefined/unknown
+	Isolation level: REPEATABLE_READ [default REPEATABLE_READ]
+	JDBC fetch size: none
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-11-29T18:39:32.459+05:30  INFO 20772 --- [60-Server-App] [restartedMain] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-11-29T18:39:32.719+05:30  INFO 20772 --- [60-Server-App] [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-11-29T18:39:32.869+05:30  INFO 20772 --- [60-Server-App] [restartedMain] o.s.d.j.r.query.QueryEnhancerFactories   : Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-11-29T18:39:33.328+05:30  WARN 20772 --- [60-Server-App] [restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-11-29T18:39:33.821+05:30  INFO 20772 --- [60-Server-App] [restartedMain] r$InitializeUserDetailsManagerConfigurer : Global AuthenticationManager configured with UserDetailsService bean with name getUserDetails
+2026-11-29T18:39:34.711+05:30  INFO 20772 --- [60-Server-App] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8080 (http) with context path '/'
+2026-11-29T18:39:34.723+05:30  INFO 20772 --- [60-Server-App] [restartedMain] com.tca.Application                      : Started Application in 11.947 seconds (process running for 13.76)
+2026-11-29T18:43:17.120+05:30  INFO 20772 --- [60-Server-App] [http-nio-8080-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-11-29T18:43:17.121+05:30  INFO 20772 --- [60-Server-App] [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-11-29T18:43:17.124+05:30  INFO 20772 --- [60-Server-App] [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 3 ms
+2026-11-29T18:43:17.226+05:30 ERROR 20772 --- [60-Server-App] [http-nio-8080-exec-1] com.tca.advice.GlobalExceptionHandler    : Unexpected exception occurred: 
 
-java.lang.ArithmeticException: / by zero
-	at com.tca.api.EmployeeRestController.getEmployeeById(EmployeeRestController.java:38) ~[classes/:na]
-	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104) ~[na:na]
-	at java.base/java.lang.reflect.Method.invoke(Method.java:565) ~[na:na]
-	at org.springframework.web.method.support.InvocableHandlerMethod.doInvoke(InvocableHandlerMethod.java:252) ~[spring-web-7.0.9.jar:7.0.9]
-	at org.springframework.web.method.support.InvocableHandlerMethod.invokeForRequest(InvocableHandlerMethod.java:184) ~[spring-web-7.0.9.jar:7.0.9]
-	at org.springframework.web.servlet.mvc.method.annotation.ServletInvocableHandlerMethod.invokeAndHandle(ServletInvocableHandlerMethod.java:117) ~[spring-webmvc-7.0.9.jar:7.0.9]
-	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.invokeHandlerMethod(RequestMappingHandlerAdapter.java:934) ~[spring-webmvc-7.0.9.jar:7.0.9]
-	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.handleInternal(RequestMappingHandlerAdapter.java:853) ~[spring-webmvc-7.0.9.jar:7.0.9]
-	at org.springframework.web.servlet.mvc.method.AbstractHandlerMethodAdapter.handle(AbstractHandlerMethodAdapter.java:86) ~[spring-webmvc-7.0.9.jar:7.0.9]
+org.springframework.web.servlet.resource.NoResourceFoundException: No static resource 111 for request '/111'.
+	at org.springframework.web.servlet.resource.ResourceHttpRequestHandler.handleRequest(ResourceHttpRequestHandler.java:527) ~[spring-webmvc-7.0.9.jar:7.0.9]
+	at org.springframework.web.servlet.mvc.HttpRequestHandlerAdapter.handle(HttpRequestHandlerAdapter.java:50) ~[spring-webmvc-7.0.9.jar:7.0.9]
 	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:963) ~[spring-webmvc-7.0.9.jar:7.0.9]
 	at org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:866) ~[spring-webmvc-7.0.9.jar:7.0.9]
 	at org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:1000) ~[spring-webmvc-7.0.9.jar:7.0.9]
@@ -20,6 +51,52 @@ java.lang.ArithmeticException: / by zero
 	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:710) ~[tomcat-embed-core-11.0.24.jar:6.1]
 	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:132) ~[tomcat-embed-core-11.0.24.jar:11.0.24]
 	at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:59) ~[tomcat-embed-websocket-11.0.24.jar:11.0.24]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:111) ~[tomcat-embed-core-11.0.24.jar:11.0.24]
+	at org.springframework.web.filter.CompositeFilter$VirtualFilterChain.doFilter(CompositeFilter.java:108) ~[spring-web-7.0.9.jar:7.0.9]
+	at org.springframework.security.web.FilterChainProxy.lambda$doFilterInternal$2(FilterChainProxy.java:235) ~[spring-security-web-7.1.1.jar:7.1.1]
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:376) ~[spring-security-web-7.1.1.jar:7.1.1]
+	at org.springframework.security.web.access.intercept.AuthorizationFilter.doFilter(AuthorizationFilter.java:101) ~[spring-security-web-7.1.1.jar:7.1.1]
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:385) ~[spring-security-web-7.1.1.jar:7.1.1]
+	at org.springframework.security.web.access.ExceptionTranslationFilter.doFilter(ExceptionTranslationFilter.java:126) ~[spring-security-web-7.1.1.jar:7.1.1]
+	at org.springframework.security.web.access.ExceptionTranslationFilter.doFilter(ExceptionTranslationFilter.java:120) ~[spring-security-web-7.1.1.jar:7.1.1]
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:385) ~[spring-security-web-7.1.1.jar:7.1.1]
+	at org.springframework.security.web.authentication.AnonymousAuthenticationFilter.doFilter(AnonymousAuthenticationFilter.java:100) ~[spring-security-web-7.1.1.jar:7.1.1]
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:385) ~[spring-security-web-7.1.1.jar:7.1.1]
+	at org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter.doFilter(SecurityContextHolderAwareRequestFilter.java:181) ~[spring-security-web-7.1.1.jar:7.1.1]
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:385) ~[spring-security-web-7.1.1.jar:7.1.1]
+	at org.springframework.security.web.savedrequest.RequestCacheAwareFilter.doFilter(RequestCacheAwareFilter.java:63) ~[spring-security-web-7.1.1.jar:7.1.1]
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:385) ~[spring-security-web-7.1.1.jar:7.1.1]
+	at org.springframework.security.web.authentication.www.BasicAuthenticationFilter.doFilterInternal(BasicAuthenticationFilter.java:198) ~[spring-security-web-7.1.1.jar:7.1.1]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-7.0.9.jar:7.0.9]
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:385) ~[spring-security-web-7.1.1.jar:7.1.1]
+	at org.springframework.security.web.authentication.logout.LogoutFilter.doFilter(LogoutFilter.java:110) ~[spring-security-web-7.1.1.jar:7.1.1]
+	at org.springframework.security.web.authentication.logout.LogoutFilter.doFilter(LogoutFilter.java:96) ~[spring-security-web-7.1.1.jar:7.1.1]
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:385) ~[spring-security-web-7.1.1.jar:7.1.1]
+	at org.springframework.security.web.csrf.CsrfFilter.doFilterInternal(CsrfFilter.java:118) ~[spring-security-web-7.1.1.jar:7.1.1]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-7.0.9.jar:7.0.9]
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:385) ~[spring-security-web-7.1.1.jar:7.1.1]
+	at org.springframework.security.web.header.HeaderWriterFilter.doHeadersAfter(HeaderWriterFilter.java:90) ~[spring-security-web-7.1.1.jar:7.1.1]
+	at org.springframework.security.web.header.HeaderWriterFilter.doFilterInternal(HeaderWriterFilter.java:75) ~[spring-security-web-7.1.1.jar:7.1.1]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-7.0.9.jar:7.0.9]
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:385) ~[spring-security-web-7.1.1.jar:7.1.1]
+	at org.springframework.security.web.context.SecurityContextHolderFilter.doFilter(SecurityContextHolderFilter.java:82) ~[spring-security-web-7.1.1.jar:7.1.1]
+	at org.springframework.security.web.context.SecurityContextHolderFilter.doFilter(SecurityContextHolderFilter.java:69) ~[spring-security-web-7.1.1.jar:7.1.1]
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:385) ~[spring-security-web-7.1.1.jar:7.1.1]
+	at org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter.doFilterInternal(WebAsyncManagerIntegrationFilter.java:62) ~[spring-security-web-7.1.1.jar:7.1.1]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-7.0.9.jar:7.0.9]
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:385) ~[spring-security-web-7.1.1.jar:7.1.1]
+	at org.springframework.security.web.session.DisableEncodeUrlFilter.doFilterInternal(DisableEncodeUrlFilter.java:42) ~[spring-security-web-7.1.1.jar:7.1.1]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-7.0.9.jar:7.0.9]
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:385) ~[spring-security-web-7.1.1.jar:7.1.1]
+	at org.springframework.security.web.FilterChainProxy.doFilterInternal(FilterChainProxy.java:237) ~[spring-security-web-7.1.1.jar:7.1.1]
+	at org.springframework.security.web.FilterChainProxy.doFilter(FilterChainProxy.java:195) ~[spring-security-web-7.1.1.jar:7.1.1]
+	at org.springframework.web.filter.CompositeFilter$VirtualFilterChain.doFilter(CompositeFilter.java:113) ~[spring-web-7.0.9.jar:7.0.9]
+	at org.springframework.web.filter.ServletRequestPathFilter.doFilter(ServletRequestPathFilter.java:52) ~[spring-web-7.0.9.jar:7.0.9]
+	at org.springframework.web.filter.CompositeFilter$VirtualFilterChain.doFilter(CompositeFilter.java:113) ~[spring-web-7.0.9.jar:7.0.9]
+	at org.springframework.web.filter.CompositeFilter.doFilter(CompositeFilter.java:74) ~[spring-web-7.0.9.jar:7.0.9]
+	at org.springframework.security.config.annotation.web.configuration.WebSecurityConfiguration$CompositeFilterChainProxy.doFilter(WebSecurityConfiguration.java:317) ~[spring-security-config-7.1.1.jar:7.1.1]
+	at org.springframework.web.filter.DelegatingFilterProxy.invokeDelegate(DelegatingFilterProxy.java:355) ~[spring-web-7.0.9.jar:7.0.9]
+	at org.springframework.web.filter.DelegatingFilterProxy.doFilter(DelegatingFilterProxy.java:272) ~[spring-web-7.0.9.jar:7.0.9]
 	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:111) ~[tomcat-embed-core-11.0.24.jar:11.0.24]
 	at org.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:100) ~[spring-web-7.0.9.jar:7.0.9]
 	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-7.0.9.jar:7.0.9]
@@ -47,28 +124,28 @@ java.lang.ArithmeticException: / by zero
 	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:74) ~[tomcat-embed-core-11.0.24.jar:11.0.24]
 	at java.base/java.lang.Thread.run(Thread.java:1474) ~[na:na]
 
-2026-11-23T17:05:05.494+05:30  WARN 12996 --- [60-Server-App] [http-nio-8080-exec-3] .m.m.a.ExceptionHandlerExceptionResolver : Resolved [java.lang.ArithmeticException: / by zero]
-2026-11-23T17:13:54.932+05:30  INFO 12996 --- [60-Server-App] [File Watcher] rtingClassPathChangeChangedEventListener : Restarting due to 1 class path change (0 additions, 0 deletions, 1 modification)
-2026-11-23T17:13:54.935+05:30  INFO 12996 --- [60-Server-App] [Thread-29] o.s.boot.tomcat.GracefulShutdown         : Commencing graceful shutdown. Waiting for active requests to complete
-2026-11-23T17:13:54.943+05:30  INFO 12996 --- [60-Server-App] [tomcat-shutdown] o.s.boot.tomcat.GracefulShutdown         : Graceful shutdown complete
-2026-11-23T17:13:54.950+05:30  INFO 12996 --- [60-Server-App] [Thread-29] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
-2026-11-23T17:13:54.952+05:30  INFO 12996 --- [60-Server-App] [Thread-29] com.zaxxer.hikari.HikariDataSource       : HikariPool-8 - Shutdown initiated...
-2026-11-23T17:13:54.965+05:30  INFO 12996 --- [60-Server-App] [Thread-29] com.zaxxer.hikari.HikariDataSource       : HikariPool-8 - Shutdown completed.
-2026-11-23T17:13:55.099+05:30  INFO 12996 --- [60-Server-App] [restartedMain] com.tca.Application                      : Starting Application using Java 25.0.3 with PID 12996 (D:\JAVA\Spring-Boot-2026\SB-Workspaces\06-spring-REST\62-Logging-App-Rest-API\target\classes started by G P LOHARKHEDE in D:\JAVA\Spring-Boot-2026\SB-Workspaces\06-spring-REST\62-Logging-App-Rest-API)
-2026-11-23T17:13:55.100+05:30  INFO 12996 --- [60-Server-App] [restartedMain] com.tca.Application                      : No active profile set, falling back to 1 default profile: "default"
-2026-11-23T17:13:55.329+05:30  INFO 12996 --- [60-Server-App] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
-2026-11-23T17:13:55.344+05:30  INFO 12996 --- [60-Server-App] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 13 ms. Found 1 JPA repository interface.
-2026-11-23T17:13:55.468+05:30  INFO 12996 --- [60-Server-App] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8080 (http)
-2026-11-23T17:13:55.471+05:30  INFO 12996 --- [60-Server-App] [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
-2026-11-23T17:13:55.471+05:30  INFO 12996 --- [60-Server-App] [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.24]
-2026-11-23T17:13:55.511+05:30  INFO 12996 --- [60-Server-App] [restartedMain] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 407 ms
-2026-11-23T17:13:55.575+05:30  INFO 12996 --- [60-Server-App] [restartedMain] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
-2026-11-23T17:13:55.620+05:30  INFO 12996 --- [60-Server-App] [restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
-2026-11-23T17:13:55.622+05:30  INFO 12996 --- [60-Server-App] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-9 - Starting...
-2026-11-23T17:13:55.649+05:30  INFO 12996 --- [60-Server-App] [restartedMain] com.zaxxer.hikari.pool.HikariPool        : HikariPool-9 - Added connection com.mysql.cj.jdbc.ConnectionImpl@20e572fb
-2026-11-23T17:13:55.649+05:30  INFO 12996 --- [60-Server-App] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-9 - Start completed.
-2026-11-23T17:13:55.651+05:30  WARN 12996 --- [60-Server-App] [restartedMain] org.hibernate.orm.deprecation            : HHH90000025: MySQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
-2026-11-23T17:13:55.653+05:30  INFO 12996 --- [60-Server-App] [restartedMain] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+2026-11-29T18:43:17.272+05:30  WARN 20772 --- [60-Server-App] [http-nio-8080-exec-1] .m.m.a.ExceptionHandlerExceptionResolver : Resolved [org.springframework.web.servlet.resource.NoResourceFoundException: No static resource 111 for request '/111'.]
+2026-11-29T18:43:50.861+05:30  INFO 20772 --- [60-Server-App] [File Watcher] rtingClassPathChangeChangedEventListener : Restarting due to 1 class path change (0 additions, 0 deletions, 1 modification)
+2026-11-29T18:43:50.879+05:30  INFO 20772 --- [60-Server-App] [Thread-1] o.s.boot.tomcat.GracefulShutdown         : Commencing graceful shutdown. Waiting for active requests to complete
+2026-11-29T18:43:50.891+05:30  INFO 20772 --- [60-Server-App] [tomcat-shutdown] o.s.boot.tomcat.GracefulShutdown         : Graceful shutdown complete
+2026-11-29T18:43:50.900+05:30  INFO 20772 --- [60-Server-App] [Thread-1] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-11-29T18:43:50.907+05:30  INFO 20772 --- [60-Server-App] [Thread-1] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2026-11-29T18:43:50.956+05:30  INFO 20772 --- [60-Server-App] [Thread-1] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+2026-11-29T18:43:51.196+05:30  INFO 20772 --- [60-Server-App] [restartedMain] com.tca.Application                      : Starting Application using Java 25.0.3 with PID 20772 (D:\JAVA\Spring-Boot-2026\SB-Workspaces\06-spring-REST\62-Logging-App-Rest-API\target\classes started by G P LOHARKHEDE in D:\JAVA\Spring-Boot-2026\SB-Workspaces\06-spring-REST\62-Logging-App-Rest-API)
+2026-11-29T18:43:51.198+05:30  INFO 20772 --- [60-Server-App] [restartedMain] com.tca.Application                      : No active profile set, falling back to 1 default profile: "default"
+2026-11-29T18:43:51.572+05:30  INFO 20772 --- [60-Server-App] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-11-29T18:43:51.620+05:30  INFO 20772 --- [60-Server-App] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 34 ms. Found 1 JPA repository interface.
+2026-11-29T18:43:51.798+05:30  INFO 20772 --- [60-Server-App] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8080 (http)
+2026-11-29T18:43:51.804+05:30  INFO 20772 --- [60-Server-App] [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-11-29T18:43:51.805+05:30  INFO 20772 --- [60-Server-App] [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.24]
+2026-11-29T18:43:51.866+05:30  INFO 20772 --- [60-Server-App] [restartedMain] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 663 ms
+2026-11-29T18:43:51.923+05:30  INFO 20772 --- [60-Server-App] [restartedMain] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-11-29T18:43:51.968+05:30  INFO 20772 --- [60-Server-App] [restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-11-29T18:43:51.971+05:30  INFO 20772 --- [60-Server-App] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-2 - Starting...
+2026-11-29T18:43:52.001+05:30  INFO 20772 --- [60-Server-App] [restartedMain] com.zaxxer.hikari.pool.HikariPool        : HikariPool-2 - Added connection com.mysql.cj.jdbc.ConnectionImpl@786cf8fa
+2026-11-29T18:43:52.002+05:30  INFO 20772 --- [60-Server-App] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-2 - Start completed.
+2026-11-29T18:43:52.005+05:30  WARN 20772 --- [60-Server-App] [restartedMain] org.hibernate.orm.deprecation            : HHH90000025: MySQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-11-29T18:43:52.007+05:30  INFO 20772 --- [60-Server-App] [restartedMain] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
 	Database JDBC URL [jdbc:mysql://localhost:3306/sb01db]
 	Database driver: MySQL Connector/J
 	Database dialect: MySQLDialect
@@ -80,205 +157,52 @@ java.lang.ArithmeticException: / by zero
 	Pool: DataSourceConnectionProvider
 	Minimum pool size: undefined/unknown
 	Maximum pool size: undefined/unknown
-2026-11-23T17:13:55.705+05:30  INFO 12996 --- [60-Server-App] [restartedMain] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
-2026-11-23T17:13:55.756+05:30  INFO 12996 --- [60-Server-App] [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
-2026-11-23T17:13:55.849+05:30  WARN 12996 --- [60-Server-App] [restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
-2026-11-23T17:13:56.073+05:30  INFO 12996 --- [60-Server-App] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8080 (http) with context path '/'
-2026-11-23T17:13:56.081+05:30  INFO 12996 --- [60-Server-App] [restartedMain] com.tca.Application                      : Started Application in 1.018 seconds (process running for 2251.55)
-2026-11-23T17:13:56.083+05:30  INFO 12996 --- [60-Server-App] [restartedMain] .ConditionEvaluationDeltaLoggingListener : Condition evaluation unchanged
-2026-11-23T17:14:24.839+05:30  INFO 12996 --- [60-Server-App] [File Watcher] rtingClassPathChangeChangedEventListener : Restarting due to 1 class path change (0 additions, 0 deletions, 1 modification)
-2026-11-23T17:14:24.841+05:30  INFO 12996 --- [60-Server-App] [Thread-33] o.s.boot.tomcat.GracefulShutdown         : Commencing graceful shutdown. Waiting for active requests to complete
-2026-11-23T17:14:24.849+05:30  INFO 12996 --- [60-Server-App] [tomcat-shutdown] o.s.boot.tomcat.GracefulShutdown         : Graceful shutdown complete
-2026-11-23T17:14:24.854+05:30  INFO 12996 --- [60-Server-App] [Thread-33] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
-2026-11-23T17:14:24.856+05:30  INFO 12996 --- [60-Server-App] [Thread-33] com.zaxxer.hikari.HikariDataSource       : HikariPool-9 - Shutdown initiated...
-2026-11-23T17:14:24.869+05:30  INFO 12996 --- [60-Server-App] [Thread-33] com.zaxxer.hikari.HikariDataSource       : HikariPool-9 - Shutdown completed.
-2026-11-23T17:14:24.999+05:30  INFO 12996 --- [60-Server-App] [restartedMain] com.tca.Application                      : Starting Application using Java 25.0.3 with PID 12996 (D:\JAVA\Spring-Boot-2026\SB-Workspaces\06-spring-REST\62-Logging-App-Rest-API\target\classes started by G P LOHARKHEDE in D:\JAVA\Spring-Boot-2026\SB-Workspaces\06-spring-REST\62-Logging-App-Rest-API)
-2026-11-23T17:14:24.999+05:30  INFO 12996 --- [60-Server-App] [restartedMain] com.tca.Application                      : No active profile set, falling back to 1 default profile: "default"
-2026-11-23T17:14:25.182+05:30  INFO 12996 --- [60-Server-App] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
-2026-11-23T17:14:25.198+05:30  INFO 12996 --- [60-Server-App] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 12 ms. Found 1 JPA repository interface.
-2026-11-23T17:14:25.295+05:30  INFO 12996 --- [60-Server-App] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8080 (http)
-2026-11-23T17:14:25.296+05:30  INFO 12996 --- [60-Server-App] [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
-2026-11-23T17:14:25.296+05:30  INFO 12996 --- [60-Server-App] [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.24]
-2026-11-23T17:14:25.334+05:30  INFO 12996 --- [60-Server-App] [restartedMain] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 332 ms
-2026-11-23T17:14:25.386+05:30  INFO 12996 --- [60-Server-App] [restartedMain] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
-2026-11-23T17:14:25.447+05:30  INFO 12996 --- [60-Server-App] [restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
-2026-11-23T17:14:25.450+05:30  INFO 12996 --- [60-Server-App] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-10 - Starting...
-2026-11-23T17:14:25.480+05:30  INFO 12996 --- [60-Server-App] [restartedMain] com.zaxxer.hikari.pool.HikariPool        : HikariPool-10 - Added connection com.mysql.cj.jdbc.ConnectionImpl@1316063e
-2026-11-23T17:14:25.480+05:30  INFO 12996 --- [60-Server-App] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-10 - Start completed.
-2026-11-23T17:14:25.482+05:30  WARN 12996 --- [60-Server-App] [restartedMain] org.hibernate.orm.deprecation            : HHH90000025: MySQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
-2026-11-23T17:14:25.483+05:30  INFO 12996 --- [60-Server-App] [restartedMain] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
-	Database JDBC URL [jdbc:mysql://localhost:3306/sb01db]
-	Database driver: MySQL Connector/J
-	Database dialect: MySQLDialect
-	Database version: 8.0.36
-	Default catalog/schema: sb01db/undefined
-	Autocommit mode: undefined/unknown
-	Isolation level: REPEATABLE_READ [default REPEATABLE_READ]
-	JDBC fetch size: none
-	Pool: DataSourceConnectionProvider
-	Minimum pool size: undefined/unknown
-	Maximum pool size: undefined/unknown
-2026-11-23T17:14:25.545+05:30  INFO 12996 --- [60-Server-App] [restartedMain] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
-2026-11-23T17:14:25.570+05:30  INFO 12996 --- [60-Server-App] [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
-2026-11-23T17:14:25.640+05:30  WARN 12996 --- [60-Server-App] [restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
-2026-11-23T17:14:25.783+05:30  INFO 12996 --- [60-Server-App] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8080 (http) with context path '/'
-2026-11-23T17:14:25.787+05:30  INFO 12996 --- [60-Server-App] [restartedMain] com.tca.Application                      : Started Application in 0.818 seconds (process running for 2281.256)
-2026-11-23T17:14:25.793+05:30  INFO 12996 --- [60-Server-App] [restartedMain] .ConditionEvaluationDeltaLoggingListener : Condition evaluation unchanged
-2026-11-23T17:15:19.797+05:30  INFO 12996 --- [60-Server-App] [File Watcher] rtingClassPathChangeChangedEventListener : Restarting due to 1 class path change (0 additions, 0 deletions, 1 modification)
-2026-11-23T17:15:19.800+05:30  INFO 12996 --- [60-Server-App] [Thread-37] o.s.boot.tomcat.GracefulShutdown         : Commencing graceful shutdown. Waiting for active requests to complete
-2026-11-23T17:15:19.807+05:30  INFO 12996 --- [60-Server-App] [tomcat-shutdown] o.s.boot.tomcat.GracefulShutdown         : Graceful shutdown complete
-2026-11-23T17:15:19.810+05:30  INFO 12996 --- [60-Server-App] [Thread-37] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
-2026-11-23T17:15:19.811+05:30  INFO 12996 --- [60-Server-App] [Thread-37] com.zaxxer.hikari.HikariDataSource       : HikariPool-10 - Shutdown initiated...
-2026-11-23T17:15:19.822+05:30  INFO 12996 --- [60-Server-App] [Thread-37] com.zaxxer.hikari.HikariDataSource       : HikariPool-10 - Shutdown completed.
-2026-11-23T17:15:19.946+05:30  INFO 12996 --- [60-Server-App] [restartedMain] com.tca.Application                      : Starting Application using Java 25.0.3 with PID 12996 (D:\JAVA\Spring-Boot-2026\SB-Workspaces\06-spring-REST\62-Logging-App-Rest-API\target\classes started by G P LOHARKHEDE in D:\JAVA\Spring-Boot-2026\SB-Workspaces\06-spring-REST\62-Logging-App-Rest-API)
-2026-11-23T17:15:19.946+05:30  INFO 12996 --- [60-Server-App] [restartedMain] com.tca.Application                      : No active profile set, falling back to 1 default profile: "default"
-2026-11-23T17:15:20.136+05:30  INFO 12996 --- [60-Server-App] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
-2026-11-23T17:15:20.153+05:30  INFO 12996 --- [60-Server-App] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 14 ms. Found 1 JPA repository interface.
-2026-11-23T17:15:20.277+05:30  INFO 12996 --- [60-Server-App] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8080 (http)
-2026-11-23T17:15:20.278+05:30  INFO 12996 --- [60-Server-App] [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
-2026-11-23T17:15:20.279+05:30  INFO 12996 --- [60-Server-App] [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.24]
-2026-11-23T17:15:20.331+05:30  INFO 12996 --- [60-Server-App] [restartedMain] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 382 ms
-2026-11-23T17:15:20.393+05:30  INFO 12996 --- [60-Server-App] [restartedMain] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
-2026-11-23T17:15:20.435+05:30  INFO 12996 --- [60-Server-App] [restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
-2026-11-23T17:15:20.436+05:30  INFO 12996 --- [60-Server-App] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-11 - Starting...
-2026-11-23T17:15:20.465+05:30  INFO 12996 --- [60-Server-App] [restartedMain] com.zaxxer.hikari.pool.HikariPool        : HikariPool-11 - Added connection com.mysql.cj.jdbc.ConnectionImpl@12eec557
-2026-11-23T17:15:20.466+05:30  INFO 12996 --- [60-Server-App] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-11 - Start completed.
-2026-11-23T17:15:20.468+05:30  WARN 12996 --- [60-Server-App] [restartedMain] org.hibernate.orm.deprecation            : HHH90000025: MySQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
-2026-11-23T17:15:20.470+05:30  INFO 12996 --- [60-Server-App] [restartedMain] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
-	Database JDBC URL [jdbc:mysql://localhost:3306/sb01db]
-	Database driver: MySQL Connector/J
-	Database dialect: MySQLDialect
-	Database version: 8.0.36
-	Default catalog/schema: sb01db/undefined
-	Autocommit mode: undefined/unknown
-	Isolation level: REPEATABLE_READ [default REPEATABLE_READ]
-	JDBC fetch size: none
-	Pool: DataSourceConnectionProvider
-	Minimum pool size: undefined/unknown
-	Maximum pool size: undefined/unknown
-2026-11-23T17:15:20.556+05:30  INFO 12996 --- [60-Server-App] [restartedMain] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
-2026-11-23T17:15:20.603+05:30  INFO 12996 --- [60-Server-App] [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
-2026-11-23T17:15:20.674+05:30  WARN 12996 --- [60-Server-App] [restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
-2026-11-23T17:15:20.808+05:30  INFO 12996 --- [60-Server-App] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8080 (http) with context path '/'
-2026-11-23T17:15:20.817+05:30  INFO 12996 --- [60-Server-App] [restartedMain] com.tca.Application                      : Started Application in 0.905 seconds (process running for 2336.285)
-2026-11-23T17:15:20.825+05:30  INFO 12996 --- [60-Server-App] [restartedMain] .ConditionEvaluationDeltaLoggingListener : Condition evaluation unchanged
-2026-11-23T17:16:37.110+05:30  INFO 12996 --- [60-Server-App] [File Watcher] rtingClassPathChangeChangedEventListener : Restarting due to 1 class path change (0 additions, 0 deletions, 1 modification)
-2026-11-23T17:16:37.113+05:30  INFO 12996 --- [60-Server-App] [Thread-41] o.s.boot.tomcat.GracefulShutdown         : Commencing graceful shutdown. Waiting for active requests to complete
-2026-11-23T17:16:37.121+05:30  INFO 12996 --- [60-Server-App] [tomcat-shutdown] o.s.boot.tomcat.GracefulShutdown         : Graceful shutdown complete
-2026-11-23T17:16:37.125+05:30  INFO 12996 --- [60-Server-App] [Thread-41] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
-2026-11-23T17:16:37.127+05:30  INFO 12996 --- [60-Server-App] [Thread-41] com.zaxxer.hikari.HikariDataSource       : HikariPool-11 - Shutdown initiated...
-2026-11-23T17:16:37.136+05:30  INFO 12996 --- [60-Server-App] [Thread-41] com.zaxxer.hikari.HikariDataSource       : HikariPool-11 - Shutdown completed.
-2026-11-23T17:16:37.277+05:30  INFO 12996 --- [60-Server-App] [restartedMain] com.tca.Application                      : Starting Application using Java 25.0.3 with PID 12996 (D:\JAVA\Spring-Boot-2026\SB-Workspaces\06-spring-REST\62-Logging-App-Rest-API\target\classes started by G P LOHARKHEDE in D:\JAVA\Spring-Boot-2026\SB-Workspaces\06-spring-REST\62-Logging-App-Rest-API)
-2026-11-23T17:16:37.277+05:30  INFO 12996 --- [60-Server-App] [restartedMain] com.tca.Application                      : No active profile set, falling back to 1 default profile: "default"
-2026-11-23T17:16:37.510+05:30  INFO 12996 --- [60-Server-App] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
-2026-11-23T17:16:37.528+05:30  INFO 12996 --- [60-Server-App] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 14 ms. Found 1 JPA repository interface.
-2026-11-23T17:16:37.639+05:30  INFO 12996 --- [60-Server-App] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8080 (http)
-2026-11-23T17:16:37.640+05:30  INFO 12996 --- [60-Server-App] [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
-2026-11-23T17:16:37.641+05:30  INFO 12996 --- [60-Server-App] [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.24]
-2026-11-23T17:16:37.678+05:30  INFO 12996 --- [60-Server-App] [restartedMain] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 398 ms
-2026-11-23T17:16:37.719+05:30  INFO 12996 --- [60-Server-App] [restartedMain] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
-2026-11-23T17:16:37.755+05:30  INFO 12996 --- [60-Server-App] [restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
-2026-11-23T17:16:37.756+05:30  INFO 12996 --- [60-Server-App] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-12 - Starting...
-2026-11-23T17:16:37.781+05:30  INFO 12996 --- [60-Server-App] [restartedMain] com.zaxxer.hikari.pool.HikariPool        : HikariPool-12 - Added connection com.mysql.cj.jdbc.ConnectionImpl@758fc7fc
-2026-11-23T17:16:37.782+05:30  INFO 12996 --- [60-Server-App] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-12 - Start completed.
-2026-11-23T17:16:37.784+05:30  WARN 12996 --- [60-Server-App] [restartedMain] org.hibernate.orm.deprecation            : HHH90000025: MySQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
-2026-11-23T17:16:37.785+05:30  INFO 12996 --- [60-Server-App] [restartedMain] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
-	Database JDBC URL [jdbc:mysql://localhost:3306/sb01db]
-	Database driver: MySQL Connector/J
-	Database dialect: MySQLDialect
-	Database version: 8.0.36
-	Default catalog/schema: sb01db/undefined
-	Autocommit mode: undefined/unknown
-	Isolation level: REPEATABLE_READ [default REPEATABLE_READ]
-	JDBC fetch size: none
-	Pool: DataSourceConnectionProvider
-	Minimum pool size: undefined/unknown
-	Maximum pool size: undefined/unknown
-2026-11-23T17:16:37.866+05:30  INFO 12996 --- [60-Server-App] [restartedMain] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
-2026-11-23T17:16:37.881+05:30  INFO 12996 --- [60-Server-App] [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
-2026-11-23T17:16:37.961+05:30  WARN 12996 --- [60-Server-App] [restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
-2026-11-23T17:16:38.081+05:30  INFO 12996 --- [60-Server-App] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8080 (http) with context path '/'
-2026-11-23T17:16:38.086+05:30  INFO 12996 --- [60-Server-App] [restartedMain] com.tca.Application                      : Started Application in 0.846 seconds (process running for 2413.554)
-2026-11-23T17:16:38.090+05:30  INFO 12996 --- [60-Server-App] [restartedMain] .ConditionEvaluationDeltaLoggingListener : Condition evaluation unchanged
-2026-11-23T17:17:46.298+05:30  INFO 12996 --- [60-Server-App] [File Watcher] rtingClassPathChangeChangedEventListener : Restarting due to 1 class path change (0 additions, 0 deletions, 1 modification)
-2026-11-23T17:17:46.300+05:30  INFO 12996 --- [60-Server-App] [Thread-45] o.s.boot.tomcat.GracefulShutdown         : Commencing graceful shutdown. Waiting for active requests to complete
-2026-11-23T17:17:46.305+05:30  INFO 12996 --- [60-Server-App] [tomcat-shutdown] o.s.boot.tomcat.GracefulShutdown         : Graceful shutdown complete
-2026-11-23T17:17:46.308+05:30  INFO 12996 --- [60-Server-App] [Thread-45] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
-2026-11-23T17:17:46.309+05:30  INFO 12996 --- [60-Server-App] [Thread-45] com.zaxxer.hikari.HikariDataSource       : HikariPool-12 - Shutdown initiated...
-2026-11-23T17:17:46.317+05:30  INFO 12996 --- [60-Server-App] [Thread-45] com.zaxxer.hikari.HikariDataSource       : HikariPool-12 - Shutdown completed.
-2026-11-23T17:17:46.438+05:30  INFO 12996 --- [60-Server-App] [restartedMain] com.tca.Application                      : Starting Application using Java 25.0.3 with PID 12996 (D:\JAVA\Spring-Boot-2026\SB-Workspaces\06-spring-REST\62-Logging-App-Rest-API\target\classes started by G P LOHARKHEDE in D:\JAVA\Spring-Boot-2026\SB-Workspaces\06-spring-REST\62-Logging-App-Rest-API)
-2026-11-23T17:17:46.438+05:30  INFO 12996 --- [60-Server-App] [restartedMain] com.tca.Application                      : No active profile set, falling back to 1 default profile: "default"
-2026-11-23T17:17:46.639+05:30  INFO 12996 --- [60-Server-App] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
-2026-11-23T17:17:46.656+05:30  INFO 12996 --- [60-Server-App] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 13 ms. Found 1 JPA repository interface.
-2026-11-23T17:17:46.754+05:30  INFO 12996 --- [60-Server-App] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8080 (http)
-2026-11-23T17:17:46.756+05:30  INFO 12996 --- [60-Server-App] [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
-2026-11-23T17:17:46.756+05:30  INFO 12996 --- [60-Server-App] [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.24]
-2026-11-23T17:17:46.803+05:30  INFO 12996 --- [60-Server-App] [restartedMain] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 362 ms
-2026-11-23T17:17:46.858+05:30  INFO 12996 --- [60-Server-App] [restartedMain] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
-2026-11-23T17:17:46.897+05:30  INFO 12996 --- [60-Server-App] [restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
-2026-11-23T17:17:46.898+05:30  INFO 12996 --- [60-Server-App] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-13 - Starting...
-2026-11-23T17:17:46.939+05:30  INFO 12996 --- [60-Server-App] [restartedMain] com.zaxxer.hikari.pool.HikariPool        : HikariPool-13 - Added connection com.mysql.cj.jdbc.ConnectionImpl@5ccf8a83
-2026-11-23T17:17:46.940+05:30  INFO 12996 --- [60-Server-App] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-13 - Start completed.
-2026-11-23T17:17:46.942+05:30  WARN 12996 --- [60-Server-App] [restartedMain] org.hibernate.orm.deprecation            : HHH90000025: MySQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
-2026-11-23T17:17:46.943+05:30  INFO 12996 --- [60-Server-App] [restartedMain] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
-	Database JDBC URL [jdbc:mysql://localhost:3306/sb01db]
-	Database driver: MySQL Connector/J
-	Database dialect: MySQLDialect
-	Database version: 8.0.36
-	Default catalog/schema: sb01db/undefined
-	Autocommit mode: undefined/unknown
-	Isolation level: REPEATABLE_READ [default REPEATABLE_READ]
-	JDBC fetch size: none
-	Pool: DataSourceConnectionProvider
-	Minimum pool size: undefined/unknown
-	Maximum pool size: undefined/unknown
-2026-11-23T17:17:47.061+05:30  INFO 12996 --- [60-Server-App] [restartedMain] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
-2026-11-23T17:17:47.100+05:30  INFO 12996 --- [60-Server-App] [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
-2026-11-23T17:17:47.275+05:30  WARN 12996 --- [60-Server-App] [restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
-2026-11-23T17:17:47.472+05:30  INFO 12996 --- [60-Server-App] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8080 (http) with context path '/'
-2026-11-23T17:17:47.481+05:30  INFO 12996 --- [60-Server-App] [restartedMain] com.tca.Application                      : Started Application in 1.074 seconds (process running for 2482.949)
-2026-11-23T17:17:47.488+05:30  INFO 12996 --- [60-Server-App] [restartedMain] .ConditionEvaluationDeltaLoggingListener : Condition evaluation unchanged
-2026-11-23T17:19:33.948+05:30  INFO 12996 --- [60-Server-App] [File Watcher] rtingClassPathChangeChangedEventListener : Restarting due to 1 class path change (0 additions, 0 deletions, 1 modification)
-2026-11-23T17:19:33.950+05:30  INFO 12996 --- [60-Server-App] [Thread-49] o.s.boot.tomcat.GracefulShutdown         : Commencing graceful shutdown. Waiting for active requests to complete
-2026-11-23T17:19:33.958+05:30  INFO 12996 --- [60-Server-App] [tomcat-shutdown] o.s.boot.tomcat.GracefulShutdown         : Graceful shutdown complete
-2026-11-23T17:19:33.962+05:30  INFO 12996 --- [60-Server-App] [Thread-49] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
-2026-11-23T17:19:33.963+05:30  INFO 12996 --- [60-Server-App] [Thread-49] com.zaxxer.hikari.HikariDataSource       : HikariPool-13 - Shutdown initiated...
-2026-11-23T17:19:33.977+05:30  INFO 12996 --- [60-Server-App] [Thread-49] com.zaxxer.hikari.HikariDataSource       : HikariPool-13 - Shutdown completed.
-2026-11-23T17:19:34.089+05:30  INFO 12996 --- [60-Server-App] [restartedMain] com.tca.Application                      : Starting Application using Java 25.0.3 with PID 12996 (D:\JAVA\Spring-Boot-2026\SB-Workspaces\06-spring-REST\62-Logging-App-Rest-API\target\classes started by G P LOHARKHEDE in D:\JAVA\Spring-Boot-2026\SB-Workspaces\06-spring-REST\62-Logging-App-Rest-API)
-2026-11-23T17:19:34.089+05:30  INFO 12996 --- [60-Server-App] [restartedMain] com.tca.Application                      : No active profile set, falling back to 1 default profile: "default"
-2026-11-23T17:19:34.260+05:30  INFO 12996 --- [60-Server-App] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
-2026-11-23T17:19:34.273+05:30  INFO 12996 --- [60-Server-App] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 11 ms. Found 1 JPA repository interface.
-2026-11-23T17:19:34.358+05:30  INFO 12996 --- [60-Server-App] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8080 (http)
-2026-11-23T17:19:34.360+05:30  INFO 12996 --- [60-Server-App] [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
-2026-11-23T17:19:34.360+05:30  INFO 12996 --- [60-Server-App] [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.24]
-2026-11-23T17:19:34.403+05:30  INFO 12996 --- [60-Server-App] [restartedMain] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 311 ms
-2026-11-23T17:19:34.443+05:30  INFO 12996 --- [60-Server-App] [restartedMain] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
-2026-11-23T17:19:34.483+05:30  INFO 12996 --- [60-Server-App] [restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
-2026-11-23T17:19:34.485+05:30  INFO 12996 --- [60-Server-App] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-14 - Starting...
-2026-11-23T17:19:34.510+05:30  INFO 12996 --- [60-Server-App] [restartedMain] com.zaxxer.hikari.pool.HikariPool        : HikariPool-14 - Added connection com.mysql.cj.jdbc.ConnectionImpl@746f6e58
-2026-11-23T17:19:34.510+05:30  INFO 12996 --- [60-Server-App] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-14 - Start completed.
-2026-11-23T17:19:34.513+05:30  WARN 12996 --- [60-Server-App] [restartedMain] org.hibernate.orm.deprecation            : HHH90000025: MySQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
-2026-11-23T17:19:34.514+05:30  INFO 12996 --- [60-Server-App] [restartedMain] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
-	Database JDBC URL [jdbc:mysql://localhost:3306/sb01db]
-	Database driver: MySQL Connector/J
-	Database dialect: MySQLDialect
-	Database version: 8.0.36
-	Default catalog/schema: sb01db/undefined
-	Autocommit mode: undefined/unknown
-	Isolation level: REPEATABLE_READ [default REPEATABLE_READ]
-	JDBC fetch size: none
-	Pool: DataSourceConnectionProvider
-	Minimum pool size: undefined/unknown
-	Maximum pool size: undefined/unknown
-2026-11-23T17:19:34.584+05:30  INFO 12996 --- [60-Server-App] [restartedMain] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
-2026-11-23T17:19:34.601+05:30  INFO 12996 --- [60-Server-App] [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
-2026-11-23T17:19:34.686+05:30  WARN 12996 --- [60-Server-App] [restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
-2026-11-23T17:19:34.812+05:30  INFO 12996 --- [60-Server-App] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8080 (http) with context path '/'
-2026-11-23T17:19:34.818+05:30  INFO 12996 --- [60-Server-App] [restartedMain] com.tca.Application                      : Started Application in 0.754 seconds (process running for 2590.287)
-2026-11-23T17:19:34.824+05:30  INFO 12996 --- [60-Server-App] [restartedMain] .ConditionEvaluationDeltaLoggingListener : Condition evaluation unchanged
-2026-11-23T18:29:46.499+05:30  INFO 12996 --- [60-Server-App] [RMI TCP Connection(159)-127.0.0.1] inMXBeanRegistrar$SpringApplicationAdmin : Application shutdown requested.
-2026-11-23T18:29:46.501+05:30  INFO 12996 --- [60-Server-App] [RMI TCP Connection(159)-127.0.0.1] o.s.boot.tomcat.GracefulShutdown         : Commencing graceful shutdown. Waiting for active requests to complete
-2026-11-23T18:29:46.508+05:30  INFO 12996 --- [60-Server-App] [tomcat-shutdown] o.s.boot.tomcat.GracefulShutdown         : Graceful shutdown complete
-2026-11-23T18:29:46.513+05:30  INFO 12996 --- [60-Server-App] [RMI TCP Connection(159)-127.0.0.1] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
-2026-11-23T18:29:46.515+05:30  INFO 12996 --- [60-Server-App] [RMI TCP Connection(159)-127.0.0.1] com.zaxxer.hikari.HikariDataSource       : HikariPool-14 - Shutdown initiated...
-2026-11-23T18:29:46.527+05:30  INFO 12996 --- [60-Server-App] [RMI TCP Connection(159)-127.0.0.1] com.zaxxer.hikari.HikariDataSource       : HikariPool-14 - Shutdown completed.
+2026-11-29T18:43:52.069+05:30  INFO 20772 --- [60-Server-App] [restartedMain] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-11-29T18:43:52.110+05:30  INFO 20772 --- [60-Server-App] [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-11-29T18:43:52.222+05:30  WARN 20772 --- [60-Server-App] [restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-11-29T18:43:52.539+05:30  INFO 20772 --- [60-Server-App] [restartedMain] r$InitializeUserDetailsManagerConfigurer : Global AuthenticationManager configured with UserDetailsService bean with name getUserDetails
+2026-11-29T18:43:52.771+05:30  INFO 20772 --- [60-Server-App] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8080 (http) with context path '/'
+2026-11-29T18:43:52.784+05:30  INFO 20772 --- [60-Server-App] [restartedMain] com.tca.Application                      : Started Application in 1.632 seconds (process running for 271.821)
+2026-11-29T18:43:52.795+05:30  INFO 20772 --- [60-Server-App] [restartedMain] .ConditionEvaluationDeltaLoggingListener : Condition evaluation delta:
+
+
+==========================
+CONDITION EVALUATION DELTA
+==========================
+
+
+Positive matches:
+-----------------
+
+    None
+
+
+Negative matches:
+-----------------
+
+   ServletWebSecurityAutoConfiguration.EnableWebSecurityConfiguration:
+      Did not match:
+         - @ConditionalOnMissingBean (names: springSecurityFilterChain; SearchStrategy: all) found beans named springSecurityFilterChain (OnBeanCondition)
+      Matched:
+         - @ConditionalOnClass found required class 'org.springframework.security.config.annotation.web.configuration.EnableWebSecurity' (OnClassCondition)
+
+
+Exclusions:
+-----------
+
+    None
+
+
+Unconditional classes:
+----------------------
+
+    None
+
+
+
+2026-11-29T18:44:45.427+05:30  INFO 20772 --- [60-Server-App] [RMI TCP Connection(16)-127.0.0.1] inMXBeanRegistrar$SpringApplicationAdmin : Application shutdown requested.
+2026-11-29T18:44:45.429+05:30  INFO 20772 --- [60-Server-App] [RMI TCP Connection(16)-127.0.0.1] o.s.boot.tomcat.GracefulShutdown         : Commencing graceful shutdown. Waiting for active requests to complete
+2026-11-29T18:44:45.435+05:30  INFO 20772 --- [60-Server-App] [tomcat-shutdown] o.s.boot.tomcat.GracefulShutdown         : Graceful shutdown complete
+2026-11-29T18:44:45.439+05:30  INFO 20772 --- [60-Server-App] [RMI TCP Connection(16)-127.0.0.1] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-11-29T18:44:45.441+05:30  INFO 20772 --- [60-Server-App] [RMI TCP Connection(16)-127.0.0.1] com.zaxxer.hikari.HikariDataSource       : HikariPool-2 - Shutdown initiated...
+2026-11-29T18:44:45.453+05:30  INFO 20772 --- [60-Server-App] [RMI TCP Connection(16)-127.0.0.1] com.zaxxer.hikari.HikariDataSource       : HikariPool-2 - Shutdown completed.
