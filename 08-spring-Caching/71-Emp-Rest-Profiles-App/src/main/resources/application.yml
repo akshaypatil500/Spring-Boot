@@ -1,0 +1,39 @@
+spring:
+  application:
+    name: 71-Emp-Rest-Profiles-App
+  profiles:
+    active: dev
+  datasource:
+    driver-class-name: com.mysql.cj.jdbc.Driver
+    url: jdbc:mysql://localhost:3306/sb01db
+    username: root  
+    password: akki    
+  jpa:
+    database-platform: org.hibernate.dialect.MySQLDialect
+    show: true 
+    properties:
+      hibernate:
+        format_sql: true
+    hibernate:
+      ddl-auto: update
+server:
+  port: 8080
+
+---
+
+spring:
+  config:
+    activate:
+      on-profile: "dev"
+server:
+  port: 9091		
+
+---
+spring:
+  config:
+    activate:
+      on-profile: "test"
+server:
+  port: 9092
+      
+   
